@@ -20,6 +20,3 @@ Solution applied
 Based on those requirements and my knowledge I have decided to design a very simple language that would generate Pseudo Code (PCode).
 This PCode would then be interpreted in a PCode executor.
 
-Language definition
-------
-
