@@ -1,6 +1,14 @@
 Language definition
 ===================
 
+CPES_Language has a simple tokenizer (no flex/bison) and request some orders in the form of : 
+```
+func arg1 arg2 argn;
+```
+Space between each token is mandatory.
+';' terminator is also mandatory.
+
+
 Comments
 ------
 
@@ -30,4 +38,17 @@ var test;
 
 Variables assignation
 ------
+
+Assignation let you assign a fixed value or variable.
+
+Syntax : 
+```
+foo = 128;
+let foo = 128;
+foo = 0x80;
+foo = 0b10000000;
+let a1 = 0b1101111010101101;
+let a0 = a1;
+```
+
 
